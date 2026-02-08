@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Tafadzwa & Panashe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f5f5f5;
+            margin-top: 120px;
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        #message {
+            margin-top: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Tafadzwa & Panashe 💙</h2>
+    <p>Important question… do you love me?</p>
+
+    <button onclick="yesClicked()">YES</button>
+    <button onclick="noClicked()">NO</button>
+
+    <div id="message"></div>
+
+    <script>
+        function yesClicked() {
+            document.getElementById("message").innerText =
+            "Obviously you fell for that 😂 I got bored and decided to code something to entertain your boring lives.";
+        }
+
+        function noClicked() {
+            document.getElementById("message").innerText =
+            "I knew you would do it out of curiosity 😏 still, you know you love me.";
+        }
+    </script>
+
+</body>
+</html>
